@@ -1,0 +1,76 @@
+{
+  "title": "BRICS Expansion & De-Dollarization Tracker (2001-Present)",
+  "id": "belbino/brics-dedollarization-tracker-2001-present",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "brics",
+    "de-dollarization",
+    "currency reserves",
+    "imf cofer",
+    "swift payments",
+    "gold reserves",
+    "world bank",
+    "geopolitics",
+    "global finance",
+    "fx reserves",
+    "renminbi",
+    "usd dominance",
+    "panel data",
+    "quarterly"
+  ],
+  "collaborators": [],
+  "data": [
+    {
+      "description": "Quarterly macro indicators - IMF COFER FX reserve shares, SWIFT payment currency shares, gold reserves for BRICS members, BRICS vs G7 economic weight, and composite de-dollarization index",
+      "name": "macro_quarterly",
+      "path": "macro_quarterly.csv",
+      "schema": {
+        "fields": [
+          { "name": "quarter",                        "title": "Quarter in YYYY-QN format",                             "type": "string"  },
+          { "name": "usd_share_reserves_pct",         "title": "USD share of global allocated FX reserves (%)",        "type": "number"  },
+          { "name": "eur_share_reserves_pct",         "title": "EUR share of global allocated FX reserves (%)",        "type": "number"  },
+          { "name": "cny_share_reserves_pct",         "title": "CNY share of global allocated FX reserves (%)",        "type": "number"  },
+          { "name": "gbp_share_reserves_pct",         "title": "GBP share of global allocated FX reserves (%)",        "type": "number"  },
+          { "name": "jpy_share_reserves_pct",         "title": "JPY share of global allocated FX reserves (%)",        "type": "number"  },
+          { "name": "other_currencies_pct",           "title": "All other currencies share (%)",                       "type": "number"  },
+          { "name": "total_global_reserves_usd_bn",   "title": "Total world allocated FX reserves (USD billions)",     "type": "number"  },
+          { "name": "swift_usd_payment_share_pct",    "title": "USD share of global SWIFT transactions (%)",           "type": "number"  },
+          { "name": "swift_cny_payment_share_pct",    "title": "CNY share of global SWIFT transactions (%)",           "type": "number"  },
+          { "name": "brics_gold_reserves_total_t",    "title": "Total BRICS members gold holdings (metric tonnes)",    "type": "number"  },
+          { "name": "china_gold_reserves_t",          "title": "China central bank gold holdings (metric tonnes)",     "type": "number"  },
+          { "name": "russia_gold_reserves_t",         "title": "Russia central bank gold holdings (metric tonnes)",    "type": "number"  },
+          { "name": "india_gold_reserves_t",          "title": "India central bank gold holdings (metric tonnes)",     "type": "number"  },
+          { "name": "us_sanctions_count",             "title": "Active OFAC sanctions programs count",                 "type": "integer" },
+          { "name": "brics_member_count",             "title": "Number of full BRICS members that year",               "type": "integer" },
+          { "name": "brics_gdp_ppp_share_world_pct",  "title": "BRICS combined GDP PPP as % of world GDP",             "type": "number"  },
+          { "name": "g7_gdp_ppp_share_world_pct",     "title": "G7 combined GDP PPP as % of world GDP",                "type": "number"  },
+          { "name": "brics_population_share_pct",     "title": "BRICS population as % of world population",            "type": "number"  },
+          { "name": "dedollarization_index",          "title": "Composite 0-100 de-dollarization score",               "type": "number"  }
+        ]
+      }
+    },
+    {
+      "description": "Annual per-country panel for all BRICS full members and partner states - GDP, trade with China, central bank swap lines, and de-dollarization posture",
+      "name": "brics_members",
+      "path": "brics_members.csv",
+      "schema": {
+        "fields": [
+          { "name": "year",                         "title": "Calendar year",                                          "type": "integer" },
+          { "name": "country",                      "title": "Country name",                                           "type": "string"  },
+          { "name": "iso3_code",                    "title": "ISO-3166 Alpha-3 country code",                          "type": "string"  },
+          { "name": "member_status",                "title": "Full Member / Partner / Observer / Applicant",           "type": "string"  },
+          { "name": "joined_year",                  "title": "Year country joined or applied",                         "type": "integer" },
+          { "name": "gdp_usd_bn",                   "title": "Nominal GDP (USD billions)",                             "type": "number"  },
+          { "name": "gdp_ppp_usd_bn",               "title": "GDP PPP (USD billions)",                                 "type": "number"  },
+          { "name": "trade_with_china_usd_bn",      "title": "Bilateral trade volume with China (USD billions)",       "type": "number"  },
+          { "name": "usd_in_bilateral_trade_pct",   "title": "Estimated % of bilateral trade settled in USD",          "type": "number"  },
+          { "name": "central_bank_swap_with_china", "title": "1 = active CNY swap line with PBoC",                    "type": "integer" }
+        ]
+      }
+    }
+  ]
+}
